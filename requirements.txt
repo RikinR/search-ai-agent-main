@@ -1,0 +1,17 @@
+# Web
+flask>=3.0.0
+
+# HTTP + HTML
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# LLM (Groq) via LangChain
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-groq>=0.2.0
+
+# DuckDuckGo search (package name: ddgs)
+ddgs>=9.0.0
+
+# Load .env in development
+python-dotenv>=1.0.0
